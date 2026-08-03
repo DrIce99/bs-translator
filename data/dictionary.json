@@ -1,0 +1,2854 @@
+[
+  {
+    "bs": "a",
+    "it": "a",
+    "pos": "prep",
+    "variants": [],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "abasia",
+    "it": "abbazia",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "al",
+    "it": "valle",
+    "pos": "n.f",
+    "variants": [
+      "\"val\""
+    ],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ala",
+    "it": "ala",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "altare",
+    "it": "altare",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "amùr",
+    "it": "amore",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "an",
+    "it": "anno",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "andà",
+    "it": "andare",
+    "pos": "v.in",
+    "variants": [],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "anima",
+    "it": "anima",
+    "pos": "n.f",
+    "variants": [
+      "anema"
+    ],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "aqua",
+    "it": "acqua",
+    "pos": "n.f",
+    "variants": [
+      "aiva in Val Trompia e Val Sabbia"
+    ],
+    "notes": "pioggia",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "arabià",
+    "it": "arrabbiare",
+    "pos": "v.i",
+    "variants": [
+      "rabià"
+    ],
+    "notes": "~s = arrabbiarsi",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "arancia",
+    "it": "arancia",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "arancio",
+    "it": "arancione",
+    "pos": "",
+    "variants": [
+      "aranciù"
+    ],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "aria",
+    "it": "aria",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "armilì",
+    "it": "mignolo (anche dit ~)",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "aròst",
+    "it": "arrosto",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "articiòc",
+    "it": "carciofo",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "asé",
+    "it": "abbastanza",
+    "pos": "",
+    "variants": [],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "argàgn",
+    "it": "aggeggio",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "arzènt",
+    "it": "argento",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "autobus",
+    "it": "autobus",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "A",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "baga",
+    "it": "pancia",
+    "pos": "s.f",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "baghèt",
+    "it": "cornamusa lombarda con due soli bordoni",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "baià",
+    "it": "abbaiare",
+    "pos": "v.t",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "baita",
+    "it": "baita, casa",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "bala",
+    "it": "palla",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "balla, bugia",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "balcù",
+    "it": "balcone",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "balòs",
+    "it": "monello, birichino",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "balù",
+    "it": "pallone",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "barba",
+    "it": "barba",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "briccone, brigante",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "barbài",
+    "it": "cianfrusaglia, oggetto inutile",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "bas",
+    "it": "basso",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "basa",
+    "it": "bassa bresciana",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "bazia",
+    "it": "ciotola",
+    "pos": "n.f",
+    "variants": [
+      "o basgia"
+    ],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "bazà",
+    "it": "baciare",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "bèl",
+    "it": "bello",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "biànc",
+    "it": "bianco",
+    "pos": "agg",
+    "variants": [],
+    "notes": "(n.m.) bianco",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "bigà",
+    "it": "litigare",
+    "pos": "v.i",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "bigaröl",
+    "it": "grembiule",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "bigol",
+    "it": "spaghetto",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "ombelico",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "biròcc",
+    "it": "calesse",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "blö",
+    "it": "blu",
+    "pos": "agg",
+    "variants": [],
+    "notes": "(n.m.) blu",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "böba",
+    "it": "upupa",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "borlà",
+    "it": "cadere",
+    "pos": "v.in",
+    "variants": [
+      "zó"
+    ],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "bòsgia",
+    "it": "bugia",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "truciolo da pialla del legno",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "bòt",
+    "it": "botto, l'una",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "bòta",
+    "it": "botta",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "bras",
+    "it": "braccio",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "brasà sö",
+    "it": "abbracciare",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "bröt",
+    "it": "brutto",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "B",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ca'",
+    "it": "casa, focolare domestico",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ca",
+    "it": "cane",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "caàl",
+    "it": "cavallo",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "cagà",
+    "it": "cagare",
+    "pos": "v.in",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "cal",
+    "it": "callo",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "calsèt",
+    "it": "calza",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "calt",
+    "it": "caldo",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "capo",
+    "it": "capo",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "car",
+    "it": "caro",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "car",
+    "it": "carro",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "caza",
+    "it": "casa, edificio adibito ad abitazione",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "cazo",
+    "it": "caso",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "cél",
+    "it": "cielo",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ché",
+    "it": "qui",
+    "pos": "avv",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "che",
+    "it": "che",
+    "pos": "cong.,pr",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ciaà",
+    "it": "chiavare",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ciàncol",
+    "it": "tipico gioco in legno",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ciapà",
+    "it": "prendere",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ciar",
+    "it": "chiaro",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "cicà",
+    "it": "sputare",
+    "pos": "v.in",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "cicada",
+    "it": "sputo",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "có",
+    "it": "testa, capo",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "coióni",
+    "it": "coglioni, testicoli",
+    "pos": "n.m.pl",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "conécc",
+    "it": "coniglio",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "cöntà",
+    "it": "contare",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "raccontare",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "cua",
+    "it": "coda",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "cügià",
+    "it": "cucchiaio",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "cül",
+    "it": "culo",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "cürt",
+    "it": "corto",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "C",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "dé",
+    "it": "giorno",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "de",
+    "it": "di, da",
+    "pos": "prep",
+    "variants": [],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "denàcc",
+    "it": "davanti",
+    "pos": "avv",
+    "variants": [],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "dés",
+    "it": "dieci",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "di",
+    "it": "dire",
+    "pos": "v",
+    "variants": [],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "didàl",
+    "it": "ditale",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "disdòt",
+    "it": "diciotto",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "disionare",
+    "it": "dizionario",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "disnöf",
+    "it": "diciannove",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "dit",
+    "it": "dito",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "dizisèt",
+    "it": "diciassette",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "domà",
+    "it": "domani",
+    "pos": "avv., n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "dò",
+    "it": "due",
+    "pos": "num",
+    "variants": [
+      "du"
+    ],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "dòpo",
+    "it": "dopo",
+    "pos": "",
+    "variants": [],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "dudes",
+    "it": "dodici",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "dür",
+    "it": "duro",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "düzì",
+    "it": "dovere",
+    "pos": "v.in",
+    "variants": [],
+    "notes": "",
+    "letter": "D",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "e",
+    "it": "e",
+    "pos": "cong",
+    "variants": [],
+    "notes": "",
+    "letter": "E",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "en",
+    "it": "in",
+    "pos": "prep",
+    "variants": [],
+    "notes": "",
+    "letter": "E",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "encö",
+    "it": "oggi",
+    "pos": "avv., n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "E",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "encülà",
+    "it": "inculare",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "fregare",
+    "letter": "E",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ensèma",
+    "it": "insieme",
+    "pos": "",
+    "variants": [],
+    "notes": "",
+    "letter": "E",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "entréc",
+    "it": "intero",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "E",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "fa",
+    "it": "fare",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "",
+    "letter": "F",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "fés",
+    "it": "molto",
+    "pos": "avv",
+    "variants": [
+      "spesso: fess"
+    ],
+    "notes": "",
+    "letter": "F",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "fiàt",
+    "it": "alito, fiato",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "F",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "fóbal",
+    "it": "gioco del calcio",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "pallone",
+    "letter": "F",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "frèsa",
+    "it": "fretta",
+    "pos": "n.f.sing",
+    "variants": [],
+    "notes": "",
+    "letter": "F",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "frèt",
+    "it": "freddo",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "F",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "gatìgol",
+    "it": "solletico",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "G",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ghèba",
+    "it": "nebbia fitta",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "G",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ghidàs",
+    "it": "padrino",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "G",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ghidàsa",
+    "it": "madrina",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "G",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "giér",
+    "it": "ieri",
+    "pos": "avv., n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "G",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "girà",
+    "it": "girare",
+    "pos": "v.in",
+    "variants": [],
+    "notes": "(v.tr.) girare",
+    "letter": "G",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "giü",
+    "it": "uno",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "G",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "gometà",
+    "it": "vomitare",
+    "pos": "v.in",
+    "variants": [],
+    "notes": "",
+    "letter": "G",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "gombèt",
+    "it": "gomito",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "G",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "grant",
+    "it": "grande",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "G",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "gras",
+    "it": "grasso",
+    "pos": "agg",
+    "variants": [],
+    "notes": "(n.m.) grasso",
+    "letter": "G",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "gregnapola",
+    "it": "pipistrello",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "G",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "gróp",
+    "it": "nodo",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "G",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "gròs",
+    "it": "grosso",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "G",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "idèa",
+    "it": "idea",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "I",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "iga",
+    "it": "avere",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "dovere",
+    "letter": "I",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "istès",
+    "it": "uguale, lo stesso",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "I",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "la",
+    "it": "la",
+    "pos": "art",
+    "variants": [],
+    "notes": "",
+    "letter": "L",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "là",
+    "it": "là",
+    "pos": "",
+    "variants": [],
+    "notes": "",
+    "letter": "L",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "lac",
+    "it": "lago",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "L",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "laorà",
+    "it": "lavorare",
+    "pos": "v.in",
+    "variants": [],
+    "notes": "",
+    "letter": "L",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "larc",
+    "it": "largo",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "L",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "lart",
+    "it": "lardo",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "L",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "lasà",
+    "it": "lasciare",
+    "pos": "v.in",
+    "variants": [],
+    "notes": "",
+    "letter": "L",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "laùr",
+    "it": "cosa",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "L",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "lé",
+    "it": "lì",
+    "pos": "avv",
+    "variants": [],
+    "notes": "",
+    "letter": "L",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "lià",
+    "it": "levare, alzare",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "",
+    "letter": "L",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "lónc",
+    "it": "lungo",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "L",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "luì",
+    "it": "ombelico",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "L",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ma",
+    "it": "ma",
+    "pos": "cong",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "magher",
+    "it": "magro",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "magut",
+    "it": "muratore",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "mai",
+    "it": "mai",
+    "pos": "avv",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "mal",
+    "it": "male",
+    "pos": "avv.,n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "malghés",
+    "it": "malghese, mandriano",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "malmadür",
+    "it": "immaturo",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "malmustùs",
+    "it": "malmostoso, scorbutico, musone",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "manèsa",
+    "it": "maniglia",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "mangià",
+    "it": "mangiare",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "manöal",
+    "it": "manovale",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "maola",
+    "it": "fragola",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "mar",
+    "it": "mare",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "maringù",
+    "it": "falegname",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "martinèl",
+    "it": "calabrone",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "marù",
+    "it": "marrone",
+    "pos": "agg",
+    "variants": [],
+    "notes": "(n.m.) marrone",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "mé",
+    "it": "io, me",
+    "pos": "pr",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "menà",
+    "it": "menare, accompagnare",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "picchiare",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "mès",
+    "it": "mezzo",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "més",
+    "it": "mese",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "mile",
+    "it": "mille",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "miliardo",
+    "it": "miliardo",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "miliù",
+    "it": "milione",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "mòl",
+    "it": "molle",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "mònega",
+    "it": "monaca",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "moscaröla",
+    "it": "dispensa pensile con zanzariera",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "moségn",
+    "it": "moccio",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "muruze",
+    "it": "morose, fidanzate",
+    "pos": "n.f.pl",
+    "variants": [],
+    "notes": "",
+    "letter": "M",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "naser",
+    "it": "nascere",
+    "pos": "v.i",
+    "variants": [],
+    "notes": "",
+    "letter": "N",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "nèbia",
+    "it": "nebbia",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "N",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "nèdra",
+    "it": "anitra",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "N",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "néf",
+    "it": "neve",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "N",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "negà",
+    "it": "annegare",
+    "pos": "v.i",
+    "variants": [],
+    "notes": "(v.tr.) negare",
+    "letter": "N",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "négher",
+    "it": "nero",
+    "pos": "agg",
+    "variants": [],
+    "notes": "(n.m.) nero",
+    "letter": "N",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "nigol",
+    "it": "nuvola",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "(agg.) nuvoloso",
+    "letter": "N",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "nò",
+    "it": "no",
+    "pos": "avv",
+    "variants": [],
+    "notes": "",
+    "letter": "N",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "no",
+    "it": "non",
+    "pos": "avv",
+    "variants": [],
+    "notes": "",
+    "letter": "N",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "nòt",
+    "it": "notte",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "N",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "noanta",
+    "it": "novanta",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "N",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "nöf",
+    "it": "nuovo",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "N",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "nöf",
+    "it": "nove",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "N",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "nóter",
+    "it": "noi",
+    "pos": "pr",
+    "variants": [],
+    "notes": "",
+    "letter": "N",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "óbet",
+    "it": "funerale",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "O",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ólta",
+    "it": "volta",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "O",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "oltà",
+    "it": "voltare",
+    "pos": "v.in",
+    "variants": [],
+    "notes": "",
+    "letter": "O",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ónda",
+    "it": "onda",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "O",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "öndès",
+    "it": "undici",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "O",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "òstrega",
+    "it": "accidenti, caspita",
+    "pos": "inter",
+    "variants": [],
+    "notes": "",
+    "letter": "O",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "òt",
+    "it": "otto",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "O",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "otanta",
+    "it": "ottanta",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "O",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "otomana",
+    "it": "divano",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "O",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ozèl",
+    "it": "uccello",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "pene",
+    "letter": "O",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "palmös",
+    "it": "palmo",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "paiàso",
+    "it": "pagliaccio",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "panèl",
+    "it": "gradino",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "papina",
+    "it": "sberla",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "paröl",
+    "it": "pentola",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "pasà",
+    "it": "passare",
+    "pos": "v.tr., v.i",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "pè",
+    "it": "piede",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "peerù",
+    "it": "peperone",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "pégher",
+    "it": "lento, pigro",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "pégora",
+    "it": "pecora",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "pér",
+    "it": "pero",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "pera",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "per",
+    "it": "per",
+    "pos": "prep",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "perù",
+    "it": "forchetta",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "pesada",
+    "it": "calcio, pedata",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "pesèn",
+    "it": "piccolo",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "picinì",
+    "it": "piccolo, piccolino",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "piè",
+    "it": "pieno",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "piöer",
+    "it": "piovere",
+    "pos": "v.in",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "pirlo",
+    "it": "capriola",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "spritz",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "pisà",
+    "it": "pisciare",
+    "pos": "v.in",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "pò",
+    "it": "poi",
+    "pos": "avv",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "póc",
+    "it": "poco",
+    "pos": "",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "pögn",
+    "it": "pugno",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "polènta",
+    "it": "polenta",
+    "pos": "n.f.sing",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "póm",
+    "it": "mela",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "póra",
+    "it": "paura",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "portogàl",
+    "it": "arancia",
+    "pos": "n.m",
+    "variants": [
+      "portuàl"
+    ],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "prét",
+    "it": "prete",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "pucià",
+    "it": "spingere",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "pulmù",
+    "it": "polmone",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "pultruna",
+    "it": "poltrona",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "P",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "qual",
+    "it": "quale",
+    "pos": "avv",
+    "variants": [],
+    "notes": "",
+    "letter": "Q",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "quant",
+    "it": "quando",
+    "pos": "avv",
+    "variants": [],
+    "notes": "",
+    "letter": "Q",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "quaranta",
+    "it": "quaranta",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "Q",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "quater",
+    "it": "quattro",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "Q",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "quatórdes",
+    "it": "quattordici",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "Q",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "quindes",
+    "it": "quindici",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "Q",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "rabià",
+    "it": "arrabbiare",
+    "pos": "v.i",
+    "variants": [],
+    "notes": "",
+    "letter": "R",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "restèl",
+    "it": "cancello",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "R",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ria",
+    "it": "riva",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "R",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "rià",
+    "it": "arrivare",
+    "pos": "v.in",
+    "variants": [],
+    "notes": "riuscire",
+    "letter": "R",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "réf",
+    "it": "refe, filo",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "R",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "rós",
+    "it": "rosso",
+    "pos": "agg",
+    "variants": [],
+    "notes": "(n.m.) rosso",
+    "letter": "R",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ròs",
+    "it": "un sacco di",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "R",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "róza",
+    "it": "rosa",
+    "pos": "agg",
+    "variants": [],
+    "notes": "(n.m.) rosa",
+    "letter": "R",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "rözen",
+    "it": "ruggine",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "R",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "ruinà",
+    "it": "rovinare",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "",
+    "letter": "R",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sacagnàt",
+    "it": "rotto, malmesso",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sera",
+    "it": "sera",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "seréza",
+    "it": "ciliegia",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "saàta",
+    "it": "ciabatta",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sbasà",
+    "it": "abbassare",
+    "pos": "v.t",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sbüzà",
+    "it": "bucare",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "scagna",
+    "it": "sedia",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "scaldà",
+    "it": "scaldare",
+    "pos": "v.t",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "scalfarèt",
+    "it": "calza fatta in casa",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "scarsèla",
+    "it": "tasca",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "scciafù",
+    "it": "schiaffo",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "scöla",
+    "it": "scuola",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "scorezà",
+    "it": "scoreggiare",
+    "pos": "v.in",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "scür",
+    "it": "scuro",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sécia",
+    "it": "secchio",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sédes",
+    "it": "sedici",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sènt",
+    "it": "cento",
+    "pos": "num",
+    "variants": [
+      "sènto"
+    ],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sércol",
+    "it": "cerchio",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sés",
+    "it": "sei",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sesanta",
+    "it": "sessanta",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sèt",
+    "it": "sette",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "setanta",
+    "it": "settanta",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "setemana",
+    "it": "settimana",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sic",
+    "it": "cinque",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sicér",
+    "it": "lavandino",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sina",
+    "it": "scrofa",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sintàs",
+    "it": "sedersi",
+    "pos": "v.in",
+    "variants": [
+      "zó"
+    ],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "smargàgn",
+    "it": "catarro",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "smontà",
+    "it": "smontare",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "scendere da",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sö",
+    "it": "su",
+    "pos": "avv",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "söbra",
+    "it": "ciabatta chiusa davanti",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "söca",
+    "it": "zucca",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "söla",
+    "it": "suola",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sòlit",
+    "it": "solito",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "spüdà",
+    "it": "sputare",
+    "pos": "v.in., v.tr",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "spüt",
+    "it": "sputo",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "stagn",
+    "it": "duro, resistente",
+    "pos": "agg",
+    "variants": [],
+    "notes": "(n.m.) stagno",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "straacà",
+    "it": "versar fuori, rovesciare",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "strèt",
+    "it": "stretto",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "stròpa",
+    "it": "frustino fatto con fuscelli",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "sul",
+    "it": "sole",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "(agg.) solo",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "svèlto",
+    "it": "veloce, svelto",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "S",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "tacà",
+    "it": "comiciare",
+    "pos": "v.i",
+    "variants": [],
+    "notes": "attaccare, incollare",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "taià",
+    "it": "tagliare",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "talamora",
+    "it": "ragnatela",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "tant",
+    "it": "tanto",
+    "pos": "agg., avv., pr",
+    "variants": [
+      "tat"
+    ],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "taol",
+    "it": "tavolo",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "tàola",
+    "it": "tavola",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "tartaià",
+    "it": "tartagliare, balbettare",
+    "pos": "v.in",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "tè",
+    "it": "the",
+    "pos": "n",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "té",
+    "it": "tu, te",
+    "pos": "pr",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "tèner",
+    "it": "tenero",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "tèra",
+    "it": "terra",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "tirà",
+    "it": "lanciare",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "tirare",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "tirabusù",
+    "it": "cavatappi",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "tö",
+    "it": "prendere",
+    "pos": "v.t",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "tóla",
+    "it": "latta, bidone",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "töt",
+    "it": "tutto",
+    "pos": "det",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "trà",
+    "it": "sparare",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "tré",
+    "it": "tre",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "trédes",
+    "it": "tredici",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "trènta",
+    "it": "trenta",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "turna",
+    "it": "ancora, nuovamente",
+    "pos": "avv",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "turnà",
+    "it": "tornare, ritornare",
+    "pos": "v.in",
+    "variants": [],
+    "notes": "",
+    "letter": "T",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "Üs",
+    "it": "abituato",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "U",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "uzà",
+    "it": "urlare",
+    "pos": "v.t",
+    "variants": [],
+    "notes": "",
+    "letter": "U",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "uzmà",
+    "it": "apprezzare, trovare piacevole",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "",
+    "letter": "U",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "val",
+    "it": "valle",
+    "pos": "n.f",
+    "variants": [],
+    "notes": "",
+    "letter": "V",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "vècc",
+    "it": "vecchio",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "V",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "vègner",
+    "it": "venire",
+    "pos": "v.in",
+    "variants": [],
+    "notes": "",
+    "letter": "V",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "vért",
+    "it": "verde",
+    "pos": "agg",
+    "variants": [],
+    "notes": "(n.m.) verde",
+    "letter": "V",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "vint",
+    "it": "venti",
+    "pos": "num",
+    "variants": [],
+    "notes": "",
+    "letter": "V",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "völer",
+    "it": "volere",
+    "pos": "v.tr",
+    "variants": [],
+    "notes": "",
+    "letter": "V",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "vöt",
+    "it": "vuoto",
+    "pos": "agg",
+    "variants": [],
+    "notes": "",
+    "letter": "V",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "zaài",
+    "it": "cianfrusaglia",
+    "pos": "n.m",
+    "variants": [],
+    "notes": "",
+    "letter": "Z",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "zalt",
+    "it": "giallo",
+    "pos": "agg",
+    "variants": [],
+    "notes": "(n.m.) giallo",
+    "letter": "Z",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "zó",
+    "it": "giù",
+    "pos": "avv",
+    "variants": [],
+    "notes": "",
+    "letter": "Z",
+    "source": "dialetdebresa.sites.google.com"
+  },
+  {
+    "bs": "zuen",
+    "it": "giovane",
+    "pos": "agg",
+    "variants": [],
+    "notes": "(n.m.) giovane",
+    "letter": "Z",
+    "source": "dialetdebresa.sites.google.com"
+  }
+]

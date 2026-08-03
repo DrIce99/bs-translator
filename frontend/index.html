@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dialèt de Brèsa · Traduttore Bresciano ↔ Italiano</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#182420',
+          forest: '#1F3D2B',
+          forestlight: '#2F5C3F',
+          gold: '#B8891F',
+          goldlight: '#E4B94B',
+          brick: '#9A4B36',
+          paper: '#F6F4EC',
+          paperdark: '#EDE9DB',
+        },
+        fontFamily: {
+          display: ['Fraunces', 'serif'],
+          body: ['"IBM Plex Sans"', 'sans-serif'],
+          mono: ['"IBM Plex Mono"', 'monospace'],
+        },
+      },
+    },
+  };
+</script>
+<style>
+  body { background-color: #F6F4EC; }
+  .fallback-word {
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: #9A4B36;
+    text-underline-offset: 4px;
+    cursor: pointer;
+    position: relative;
+    background: rgba(154, 75, 54, 0.08);
+    border-radius: 3px;
+    padding: 0 2px;
+    transition: background-color 0.15s ease;
+  }
+  .fallback-word:hover { background-color: rgba(154, 75, 54, 0.18); }
+  .matched-word {
+    cursor: default;
+  }
+  .scrollbar-thin::-webkit-scrollbar { height: 6px; width: 6px; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { background: #C9C2AA; border-radius: 4px; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+  .fade-in { animation: fadeIn 0.2s ease-out; }
+</style>
+</head>
+<body class="font-body text-ink min-h-screen flex flex-col">
+
+  <!-- HEADER -->
+  <header class="border-b border-paperdark bg-paper/80 backdrop-blur sticky top-0 z-30">
+    <div class="max-w-5xl mx-auto px-5 py-4 flex items-center justify-between">
+      <div class="flex items-baseline gap-3">
+        <h1 class="font-display text-2xl font-semibold text-forest">Dialèt de Brèsa</h1>
+        <span class="hidden sm:inline text-sm text-ink/50 font-mono">bresciano ⇄ italiano</span>
+      </div>
+      <button id="statsToggle" class="text-sm text-forest/80 hover:text-forest border border-forest/20 rounded-full px-3 py-1.5 transition-colors">
+        📖 Dizionario &amp; contributi
+      </button>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-5xl w-full mx-auto px-5 py-8 space-y-6">
+
+    <!-- INTRO -->
+    <p class="text-ink/60 max-w-2xl leading-relaxed text-[15px]">
+      Scrivi una frase in <strong class="text-forest">bresciano</strong> o in <strong class="text-forest">italiano</strong> e ottieni una traduzione automatica basata su un dizionario collaborativo.
+      Le parole <span class="fallback-word">sottolineate</span> non sono ancora nel dizionario: puoi aiutarci ad aggiungerle.
+    </p>
+
+    <!-- TRANSLATOR CARD -->
+    <section class="bg-white rounded-2xl border border-paperdark shadow-sm overflow-hidden">
+      <div class="grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] items-stretch">
+
+        <!-- INPUT -->
+        <div class="p-5 flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <label id="sourceLangLabel" class="font-display font-semibold text-forest">Bresciano</label>
+            <span id="sourceCount" class="text-xs text-ink/40 font-mono">0 caratteri</span>
+          </div>
+          <textarea id="sourceText" rows="6"
+            class="w-full resize-none rounded-xl border border-paperdark bg-paper/40 p-3 text-[15px] leading-relaxed focus:outline-none focus:ring-2 focus:ring-gold/50 focus:border-gold placeholder:text-ink/30"
+            placeholder="Es: Mé encö gó de na a ciapà 'l tréno..."></textarea>
+        </div>
+
+        <!-- SWAP BUTTON -->
+        <div class="flex md:flex-col items-center justify-center p-2 md:p-0 border-t md:border-t-0 md:border-x border-paperdark bg-paper/30">
+          <button id="swapBtn" title="Inverti direzione"
+            class="w-10 h-10 rounded-full bg-forest text-paper flex items-center justify-center hover:bg-forestlight active:scale-95 transition-all shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 rotate-90 md:rotate-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>
+          </button>
+        </div>
+
+        <!-- OUTPUT -->
+        <div class="p-5 flex flex-col gap-2 bg-paper/20">
+          <div class="flex items-center justify-between">
+            <label id="targetLangLabel" class="font-display font-semibold text-forest">Italiano</label>
+            <span id="fallbackBadge" class="hidden text-xs text-brick font-mono bg-brick/10 rounded-full px-2 py-0.5"></span>
+          </div>
+          <div id="outputArea"
+            class="w-full min-h-[144px] rounded-xl border border-paperdark bg-white p-3 text-[15px] leading-relaxed">
+            <span class="text-ink/30 italic">La traduzione comparirà qui...</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACTION BAR -->
+      <div class="border-t border-paperdark px-5 py-3 flex flex-wrap items-center justify-between gap-3 bg-paper/40">
+        <button id="translateBtn"
+          class="bg-gold hover:bg-goldlight text-ink font-semibold px-5 py-2.5 rounded-full transition-colors shadow-sm flex items-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l6 6"/><path d="M4 14l6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="M22 22l-5-10-5 10"/><path d="M14 18h6"/></svg>
+          Traduci
+        </button>
+        <button id="correctBtn" disabled
+          class="text-sm text-forest/70 hover:text-forest disabled:opacity-30 disabled:cursor-not-allowed underline decoration-dotted underline-offset-4">
+          ✏️ Proponi una traduzione più precisa
+        </button>
+      </div>
+    </section>
+
+    <!-- LEGEND -->
+    <div class="flex flex-wrap gap-4 text-xs text-ink/50 font-mono px-1">
+      <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-forest/20 border border-forest/40"></span> parola tradotta</span>
+      <span class="flex items-center gap-1.5"><span class="fallback-word px-1">parola</span> non trovata (fallback italiano)</span>
+    </div>
+
+  </main>
+
+  <!-- ===================== DICTIONARY / COMMUNITY PANEL (slide-over) ===================== -->
+  <div id="panelOverlay" class="hidden fixed inset-0 bg-ink/40 backdrop-blur-sm z-40"></div>
+  <aside id="dictPanel" class="hidden fixed top-0 right-0 h-full w-full sm:w-[420px] bg-paper border-l border-paperdark z-50 flex flex-col shadow-2xl">
+    <div class="flex items-center justify-between px-5 py-4 border-b border-paperdark bg-white">
+      <h2 class="font-display font-semibold text-lg text-forest">Dizionario &amp; Community</h2>
+      <button id="closePanel" class="text-ink/40 hover:text-ink text-xl leading-none">&times;</button>
+    </div>
+
+    <div class="flex border-b border-paperdark bg-white text-sm">
+      <button data-tab="search" class="tab-btn flex-1 py-2.5 font-medium border-b-2 border-gold text-forest">Cerca</button>
+      <button data-tab="add" class="tab-btn flex-1 py-2.5 font-medium border-b-2 border-transparent text-ink/50">Aggiungi parola</button>
+      <button data-tab="pending" class="tab-btn flex-1 py-2.5 font-medium border-b-2 border-transparent text-ink/50">In revisione</button>
+    </div>
+
+    <div class="flex-1 overflow-y-auto scrollbar-thin p-5">
+
+      <!-- TAB: SEARCH -->
+      <div id="tab-search" class="tab-content space-y-3">
+        <input id="dictSearchInput" type="text" placeholder="Cerca una parola (bs o it)..."
+          class="w-full rounded-lg border border-paperdark px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-gold/50" />
+        <div id="dictResults" class="space-y-2 text-sm"></div>
+        <div id="dictStats" class="text-xs text-ink/40 font-mono pt-2 border-t border-paperdark mt-3"></div>
+      </div>
+
+      <!-- TAB: ADD WORD -->
+      <div id="tab-add" class="tab-content hidden space-y-3">
+        <p class="text-sm text-ink/60">Conosci una parola bresciana che manca? Aggiungila qui: sarà rivista prima di entrare nel dizionario ufficiale.</p>
+        <form id="addWordForm" class="space-y-3">
+          <div>
+            <label class="text-xs font-medium text-ink/60">Parola in Bresciano</label>
+            <input name="bs" required class="w-full rounded-lg border border-paperdark px-3 py-2 text-sm mt-1 focus:outline-none focus:ring-2 focus:ring-gold/50" placeholder="es. pizocc" />
+          </div>
+          <div>
+            <label class="text-xs font-medium text-ink/60">Traduzione in Italiano</label>
+            <input name="it" required class="w-full rounded-lg border border-paperdark px-3 py-2 text-sm mt-1 focus:outline-none focus:ring-2 focus:ring-gold/50" placeholder="es. pizzoccheri" />
+          </div>
+          <div>
+            <label class="text-xs font-medium text-ink/60">Note (opzionale)</label>
+            <input name="notes" class="w-full rounded-lg border border-paperdark px-3 py-2 text-sm mt-1 focus:outline-none focus:ring-2 focus:ring-gold/50" placeholder="uso, variante, contesto..." />
+          </div>
+          <div>
+            <label class="text-xs font-medium text-ink/60">Il tuo nome (opzionale)</label>
+            <input name="author" class="w-full rounded-lg border border-paperdark px-3 py-2 text-sm mt-1 focus:outline-none focus:ring-2 focus:ring-gold/50" placeholder="anonimo" />
+          </div>
+          <button type="submit" class="w-full bg-forest text-paper font-medium rounded-full py-2.5 hover:bg-forestlight transition-colors">
+            Invia contributo
+          </button>
+        </form>
+        <div id="addWordFeedback" class="hidden text-sm rounded-lg p-3"></div>
+      </div>
+
+      <!-- TAB: PENDING -->
+      <div id="tab-pending" class="tab-content hidden space-y-3">
+        <p class="text-sm text-ink/60">Contributi inviati dalla community, in attesa di revisione.</p>
+        <div id="pendingList" class="space-y-2 text-sm"></div>
+      </div>
+
+    </div>
+  </aside>
+
+  <!-- ===================== TOOLTIP: word not found ===================== -->
+  <div id="wordTooltip" class="hidden fixed z-50 bg-ink text-paper text-xs rounded-lg shadow-xl px-3 py-2 max-w-[220px] fade-in">
+    <p id="wordTooltipText" class="mb-2"></p>
+    <button id="wordTooltipAdd" class="bg-gold text-ink font-medium rounded-full px-3 py-1 text-xs w-full">
+      + Aggiungi traduzione
+    </button>
+  </div>
+
+  <!-- ===================== MODAL: correct sentence ===================== -->
+  <div id="correctModalOverlay" class="hidden fixed inset-0 bg-ink/50 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl fade-in">
+      <h3 class="font-display font-semibold text-lg text-forest mb-1">Proponi una traduzione più naturale</h3>
+      <p class="text-sm text-ink/50 mb-4">La tua correzione verrà inviata in revisione e aiuterà a migliorare le traduzioni future.</p>
+      <form id="correctForm" class="space-y-3">
+        <div>
+          <label class="text-xs font-medium text-ink/60">Frase originale</label>
+          <textarea name="original_text" readonly rows="2" class="w-full rounded-lg border border-paperdark px-3 py-2 text-sm mt-1 bg-paper/50"></textarea>
+        </div>
+        <div>
+          <label class="text-xs font-medium text-ink/60">Traduzione generata dal sistema</label>
+          <textarea name="machine_translation" readonly rows="2" class="w-full rounded-lg border border-paperdark px-3 py-2 text-sm mt-1 bg-paper/50"></textarea>
+        </div>
+        <div>
+          <label class="text-xs font-medium text-ink/60">La tua traduzione proposta</label>
+          <textarea name="proposed_translation" required rows="3" class="w-full rounded-lg border border-paperdark px-3 py-2 text-sm mt-1 focus:outline-none focus:ring-2 focus:ring-gold/50"></textarea>
+        </div>
+        <div>
+          <label class="text-xs font-medium text-ink/60">Il tuo nome (opzionale)</label>
+          <input name="author" class="w-full rounded-lg border border-paperdark px-3 py-2 text-sm mt-1 focus:outline-none focus:ring-2 focus:ring-gold/50" placeholder="anonimo" />
+        </div>
+        <div class="flex gap-2 pt-2">
+          <button type="button" id="cancelCorrect" class="flex-1 border border-paperdark rounded-full py-2.5 text-sm text-ink/60 hover:bg-paper">Annulla</button>
+          <button type="submit" class="flex-1 bg-forest text-paper rounded-full py-2.5 text-sm font-medium hover:bg-forestlight">Invia correzione</button>
+        </div>
+      </form>
+      <div id="correctFeedback" class="hidden mt-3 text-sm rounded-lg p-3"></div>
+    </div>
+  </div>
+
+  <footer class="text-center text-xs text-ink/40 py-6 font-mono">
+    Dizionario di base: dialetdebresa.sites.google.com · Progetto community-driven
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

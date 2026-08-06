@@ -5,9 +5,10 @@ Avvio (sviluppo locale):
     uvicorn app.main:app --reload --port 8000
 """
 
+import os
 from typing import List, Optional
 
-from fastapi import Depends, FastAPI, HTTPException, Query
+from fastapi import Depends, FastAPI, Header, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import or_
 from sqlalchemy.orm import Session
@@ -51,8 +52,33 @@ def get_translator(db: Session = Depends(get_db)) -> Translator:
     return _translator_singleton
 
 
+# ----------------------------------------------------------------------
+# AUTENTICAZIONE MODERATORE
+# ----------------------------------------------------------------------
+# Protezione minima per gli endpoint di moderazione: chi vuole approvare/
+# rifiutare un contributo deve inviare l'header "X-Moderator-Key" con il
+# valore corretto. In produzione andrebbe sostituita con un vero sistema
+# di autenticazione (utenti, ruoli, JWT, ecc.).
+MODERATOR_KEY = os.getenv("MODERATOR_KEY", "brescia-mod-2026")
+
+
+def require_moderator(x_moderator_key: Optional[str] = Header(None)):
+    if not x_moderator_key or x_moderator_key != MODERATOR_KEY:
+        raise HTTPException(status_code=401, detail="Chiave moderatore mancante o non valida")
+    return True
+
+
 @app.get("/api/health")
 def health():
+    return {"status": "ok"}
+
+
+@app.post("/api/moderator/login")
+def moderator_login(x_moderator_key: Optional[str] = Header(None)):
+    """Verifica se la chiave inviata è valida, senza eseguire nessuna azione.
+    Usato dal frontend per validare l'accesso alla modalità moderatore."""
+    if not x_moderator_key or x_moderator_key != MODERATOR_KEY:
+        raise HTTPException(status_code=401, detail="Chiave non valida")
     return {"status": "ok"}
 
 
@@ -169,6 +195,7 @@ def review_contribution(
     payload: schemas.ReviewRequest,
     db: Session = Depends(get_db),
     translator: Translator = Depends(get_translator),
+    _moderator: bool = Depends(require_moderator),
 ):
     """Approva o rifiuta un contributo. Se approvato e di tipo 'new_word',
     la voce viene aggiunta al dizionario ufficiale e la cache del traduttore

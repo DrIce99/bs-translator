@@ -11,6 +11,7 @@ const state = {
   direction: "bs_to_it", // oppure "it_to_bs"
   lastResult: null,      // ultima risposta di /api/translate
   lastSourceText: "",
+  moderatorKey: localStorage.getItem("moderatorKey") || null,
 };
 
 // ---------------------------------------------------------------------------
@@ -41,7 +42,14 @@ const el = {
   addWordForm: document.getElementById("addWordForm"),
   addWordFeedback: document.getElementById("addWordFeedback"),
 
-  pendingList: document.getElementById("pendingList"),
+  moderatorLoginBox: document.getElementById("moderatorLoginBox"),
+  moderatorLoginForm: document.getElementById("moderatorLoginForm"),
+  moderatorKeyInput: document.getElementById("moderatorKeyInput"),
+  moderatorLoginError: document.getElementById("moderatorLoginError"),
+  moderatorPanel: document.getElementById("moderatorPanel"),
+  moderatorLogout: document.getElementById("moderatorLogout"),
+  refreshModeration: document.getElementById("refreshModeration"),
+  moderationList: document.getElementById("moderationList"),
 
   wordTooltip: document.getElementById("wordTooltip"),
   wordTooltipText: document.getElementById("wordTooltipText"),
@@ -109,18 +117,49 @@ el.swapBtn.addEventListener("click", () => {
   el.outputArea.innerHTML = '<span class="text-ink/30 italic">La traduzione comparirà qui...</span>';
   el.correctBtn.disabled = true;
   updateCharCount();
+  scheduleLiveTranslate();
 });
 
 function updateCharCount() {
   const n = el.sourceText.value.length;
   el.sourceCount.textContent = `${n} caratter${n === 1 ? "e" : "i"}`;
 }
-el.sourceText.addEventListener("input", updateCharCount);
+
+// ---- Traduzione automatica mentre si scrive (live translation) ----
+// Debounce: aspetta che l'utente smetta di digitare per ~500ms prima di
+// inviare la richiesta, per non sovraccaricare il backend ad ogni tasto.
+let liveTranslateTimer = null;
+const LIVE_TRANSLATE_DELAY = 500;
+
+function scheduleLiveTranslate() {
+  clearTimeout(liveTranslateTimer);
+  const text = el.sourceText.value.trim();
+  if (!text) {
+    el.outputArea.innerHTML = '<span class="text-ink/30 italic">La traduzione comparirà qui...</span>';
+    el.fallbackBadge.classList.add("hidden");
+    el.correctBtn.disabled = true;
+    state.lastResult = null;
+    return;
+  }
+  el.sourceCount.classList.add("text-gold");
+  liveTranslateTimer = setTimeout(() => {
+    el.sourceCount.classList.remove("text-gold");
+    translate();
+  }, LIVE_TRANSLATE_DELAY);
+}
+
+el.sourceText.addEventListener("input", () => {
+  updateCharCount();
+  scheduleLiveTranslate();
+});
+
+let translateRequestSeq = 0;
 
 async function translate() {
   const text = el.sourceText.value.trim();
   if (!text) return;
 
+  const requestId = ++translateRequestSeq;
   el.translateBtn.disabled = true;
   el.translateBtn.textContent = "Traduzione...";
 
@@ -129,17 +168,22 @@ async function translate() {
       method: "POST",
       body: JSON.stringify({ text, direction: state.direction }),
     });
+    // Ignora risposte "vecchie" arrivate fuori ordine durante la digitazione veloce
+    if (requestId !== translateRequestSeq) return;
     state.lastResult = result;
     state.lastSourceText = text;
     renderOutput(result);
     el.correctBtn.disabled = false;
   } catch (err) {
+    if (requestId !== translateRequestSeq) return;
     el.outputArea.innerHTML = `<span class="text-brick">⚠️ Impossibile contattare il server di traduzione. (${escapeHtml(err.message)})</span>`;
   } finally {
-    el.translateBtn.disabled = false;
-    el.translateBtn.innerHTML = `
-      <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l6 6"/><path d="M4 14l6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="M22 22l-5-10-5 10"/><path d="M14 18h6"/></svg>
-      Traduci`;
+    if (requestId === translateRequestSeq) {
+      el.translateBtn.disabled = false;
+      el.translateBtn.innerHTML = `
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l6 6"/><path d="M4 14l6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="M22 22l-5-10-5 10"/><path d="M14 18h6"/></svg>
+        Traduci`;
+    }
   }
 }
 el.translateBtn.addEventListener("click", translate);
@@ -228,7 +272,7 @@ function openPanel(tab = "search") {
   el.panelOverlay.classList.remove("hidden");
   el.dictPanel.classList.remove("hidden");
   switchTab(tab);
-  if (tab === "pending") loadPending();
+  if (tab === "moderate") initModerationTab();
   if (tab === "search") loadStats();
 }
 function closePanelFn() {
@@ -254,7 +298,7 @@ function switchTab(tabName) {
 el.tabBtns.forEach((btn) => {
   btn.addEventListener("click", () => {
     switchTab(btn.dataset.tab);
-    if (btn.dataset.tab === "pending") loadPending();
+    if (btn.dataset.tab === "moderate") initModerationTab();
     if (btn.dataset.tab === "search") loadStats();
   });
 });
@@ -326,44 +370,141 @@ el.addWordForm.addEventListener("submit", async (e) => {
   }
 });
 
-// ---- Lista contributi in revisione ----
-async function loadPending() {
-  el.pendingList.innerHTML = `<p class="text-ink/40 italic">Caricamento...</p>`;
+// ---------------------------------------------------------------------------
+// Moderazione: login + approvazione/rifiuto dei contributi
+// ---------------------------------------------------------------------------
+async function apiFetchAuthed(path, options = {}) {
+  return apiFetch(path, {
+    ...options,
+    headers: {
+      "Content-Type": "application/json",
+      "X-Moderator-Key": state.moderatorKey || "",
+    },
+  });
+}
+
+function showModeratorLogin() {
+  el.moderatorLoginBox.classList.remove("hidden");
+  el.moderatorPanel.classList.add("hidden");
+}
+
+function showModeratorPanel() {
+  el.moderatorLoginBox.classList.add("hidden");
+  el.moderatorPanel.classList.remove("hidden");
+}
+
+function initModerationTab() {
+  if (state.moderatorKey) {
+    showModeratorPanel();
+    loadModerationList();
+  } else {
+    showModeratorLogin();
+  }
+}
+
+el.moderatorLoginForm.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const key = el.moderatorKeyInput.value.trim();
+  if (!key) return;
+  el.moderatorLoginError.classList.add("hidden");
+  try {
+    await fetch(`${API_BASE}/api/moderator/login`, {
+      method: "POST",
+      headers: { "X-Moderator-Key": key },
+    }).then((res) => {
+      if (!res.ok) throw new Error("invalid");
+    });
+    state.moderatorKey = key;
+    localStorage.setItem("moderatorKey", key);
+    el.moderatorKeyInput.value = "";
+    showModeratorPanel();
+    loadModerationList();
+  } catch (err) {
+    el.moderatorLoginError.classList.remove("hidden");
+    el.moderatorLoginError.textContent = "Chiave non valida. Riprova.";
+  }
+});
+
+el.moderatorLogout.addEventListener("click", () => {
+  state.moderatorKey = null;
+  localStorage.removeItem("moderatorKey");
+  showModeratorLogin();
+});
+
+el.refreshModeration.addEventListener("click", loadModerationList);
+
+async function loadModerationList() {
+  el.moderationList.innerHTML = `<p class="text-ink/40 italic">Caricamento...</p>`;
   try {
     const data = await apiFetch("/api/contributions?status=pending");
     if (data.length === 0) {
-      el.pendingList.innerHTML = `<p class="text-ink/40 italic">Nessun contributo in attesa. 🎉</p>`;
+      el.moderationList.innerHTML = `<p class="text-ink/40 italic">Nessun contributo in attesa. 🎉</p>`;
       return;
     }
-    el.pendingList.innerHTML = data
-      .map((c) => {
-        if (c.type === "new_word") {
-          return `
-          <div class="border border-paperdark rounded-lg p-2.5 bg-white">
-            <div class="flex items-center justify-between">
-              <span class="text-xs uppercase tracking-wide text-gold font-semibold">Nuova parola</span>
-              <span class="text-xs text-ink/30">${new Date(c.created_at).toLocaleDateString("it-IT")}</span>
-            </div>
-            <div class="mt-1"><strong class="text-forest">${escapeHtml(c.bs)}</strong> → ${escapeHtml(c.it)}</div>
-            ${c.notes ? `<div class="text-xs text-ink/40 mt-1">${escapeHtml(c.notes)}</div>` : ""}
-            <div class="text-xs text-ink/30 mt-1">da ${escapeHtml(c.author || "anonimo")}</div>
-          </div>`;
-        }
-        return `
-        <div class="border border-paperdark rounded-lg p-2.5 bg-white">
-          <div class="flex items-center justify-between">
-            <span class="text-xs uppercase tracking-wide text-brick font-semibold">Correzione frase</span>
-            <span class="text-xs text-ink/30">${new Date(c.created_at).toLocaleDateString("it-IT")}</span>
-          </div>
-          <div class="text-xs text-ink/40 mt-1">Originale: ${escapeHtml(c.original_text)}</div>
-          <div class="text-xs text-ink/40">Sistema: ${escapeHtml(c.machine_translation)}</div>
-          <div class="mt-1 text-forest">Proposta: ${escapeHtml(c.proposed_translation)}</div>
-          <div class="text-xs text-ink/30 mt-1">da ${escapeHtml(c.author || "anonimo")}</div>
-        </div>`;
-      })
-      .join("");
+    el.moderationList.innerHTML = data.map((c) => renderModerationCard(c)).join("");
+
+    el.moderationList.querySelectorAll("[data-action]").forEach((btn) => {
+      btn.addEventListener("click", () => reviewContribution(btn.dataset.id, btn.dataset.action === "approve"));
+    });
   } catch (err) {
-    el.pendingList.innerHTML = `<p class="text-brick">Errore nel caricamento.</p>`;
+    el.moderationList.innerHTML = `<p class="text-brick">Errore nel caricamento.</p>`;
+  }
+}
+
+function renderModerationCard(c) {
+  const dateStr = new Date(c.created_at).toLocaleDateString("it-IT");
+  const isNewWord = c.type === "new_word";
+  const label = isNewWord
+    ? `<span class="text-xs uppercase tracking-wide text-gold font-semibold">Nuova parola</span>`
+    : `<span class="text-xs uppercase tracking-wide text-brick font-semibold">Correzione frase</span>`;
+  const details = isNewWord
+    ? `
+      <div class="mt-1"><strong class="text-forest">${escapeHtml(c.bs)}</strong> → ${escapeHtml(c.it)}</div>
+      ${c.notes ? `<div class="text-xs text-ink/40 mt-1">${escapeHtml(c.notes)}</div>` : ""}`
+    : `
+      <div class="text-xs text-ink/40 mt-1">Originale: ${escapeHtml(c.original_text)}</div>
+      <div class="text-xs text-ink/40">Sistema: ${escapeHtml(c.machine_translation)}</div>
+      <div class="mt-1 text-forest">Proposta: ${escapeHtml(c.proposed_translation)}</div>`;
+
+  return `
+    <div id="contrib-${c.id}" class="border border-paperdark rounded-lg p-2.5 bg-white">
+      <div class="flex items-center justify-between">
+        ${label}
+        <span class="text-xs text-ink/30">${dateStr}</span>
+      </div>
+      ${details}
+      <div class="flex items-center justify-between mt-2">
+        <span class="text-xs text-ink/30">da ${escapeHtml(c.author || "anonimo")}</span>
+        <div class="flex gap-2">
+          <button data-action="reject" data-id="${c.id}"
+            class="text-xs border border-brick/40 text-brick rounded-full px-3 py-1 hover:bg-brick/10">✕ Rifiuta</button>
+          <button data-action="approve" data-id="${c.id}"
+            class="text-xs bg-forest text-paper rounded-full px-3 py-1 hover:bg-forestlight">✓ Approva</button>
+        </div>
+      </div>
+    </div>`;
+}
+
+async function reviewContribution(id, approve) {
+  const card = document.getElementById(`contrib-${id}`);
+  if (card) card.style.opacity = "0.5";
+  try {
+    await apiFetchAuthed(`/api/contributions/${id}/review`, {
+      method: "POST",
+      body: JSON.stringify({ approve }),
+    });
+    if (card) card.remove();
+    loadStats();
+  } catch (err) {
+    if (card) card.style.opacity = "1";
+    if (err.message.includes("401")) {
+      alert("Sessione moderatore scaduta o chiave non valida. Effettua di nuovo l'accesso.");
+      state.moderatorKey = null;
+      localStorage.removeItem("moderatorKey");
+      showModeratorLogin();
+    } else {
+      alert("Errore durante la revisione del contributo.");
+    }
   }
 }
 

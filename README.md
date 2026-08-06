@@ -46,6 +46,10 @@ L'interfaccia di `Translator.translate_text()` nel backend è pensata per essere
 
 Il frontend mostra le parole non tradotte **sottolineate** (stile "wavy underline"): cliccandoci sopra compare un tooltip con il pulsante **"+ Aggiungi traduzione"**, che apre il pannello laterale con il form pre-compilato.
 
+**Traduzione live:** la traduzione parte automaticamente ~500ms dopo che si smette di digitare (debounce), senza bisogno di premere "Traduci" — il pulsante resta comunque disponibile per un avvio immediato o per rilanciare la traduzione manualmente.
+
+**Interfaccia di moderazione:** nel pannello laterale, la tab **"🛡️ Moderazione"** permette di rivedere i contributi in attesa (nuove parole e correzioni di frase) e approvarli o rifiutarli con un click. L'accesso richiede una chiave moderatore (vedi sotto), salvata nel browser (`localStorage`) dopo il primo accesso. All'approvazione di una nuova parola, questa entra subito nel dizionario ufficiale e nel motore di traduzione, senza riavviare il backend.
+
 ## 3. Requisiti
 
 - Python 3.10+
@@ -81,6 +85,23 @@ uvicorn app.main:app --reload --port 8000
 
 L'API sarà disponibile su **http://127.0.0.1:8000**.
 Documentazione interattiva (Swagger UI) generata automaticamente da FastAPI: **http://127.0.0.1:8000/docs**
+
+#### Chiave moderatore
+
+Gli endpoint di approvazione/rifiuto contributi (`/api/moderator/login` e `/api/contributions/{id}/review`) richiedono l'header `X-Moderator-Key`. Il valore di default è:
+
+```
+brescia-mod-2026
+```
+
+Per usarne uno personalizzato, imposta la variabile d'ambiente **prima di avviare** il server:
+
+```bash
+export MODERATOR_KEY="la-tua-chiave-segreta"
+uvicorn app.main:app --reload --port 8000
+```
+
+Questa è una chiave condivisa pensata per lo sviluppo/demo: in produzione andrebbe sostituita con un vero sistema di autenticazione (utenti nominali, ruoli, JWT, ecc.).
 
 ### 4.3 Frontend
 
@@ -119,15 +140,19 @@ uvicorn app.main:app --port 8000
 | `POST` | `/api/contributions/word` | Propone una nuova parola/traduzione (stato `pending`) |
 | `POST` | `/api/contributions/correction` | Propone una correzione di una frase tradotta (stato `pending`) |
 | `GET` | `/api/contributions?status=pending` | Elenca i contributi (filtrabili per stato) |
-| `POST` | `/api/contributions/{id}/review` | Approva (`{"approve": true}`) o rifiuta un contributo. Se approvato e di tipo "nuova parola", la voce entra subito nel dizionario ufficiale. |
+| `POST` | `/api/moderator/login` | 🔒 Verifica una chiave moderatore (header `X-Moderator-Key`) |
+| `POST` | `/api/contributions/{id}/review` | 🔒 Approva (`{"approve": true}`) o rifiuta un contributo. Richiede header `X-Moderator-Key`. Se approvato e di tipo "nuova parola", la voce entra subito nel dizionario ufficiale. |
+
+🔒 = richiede l'header `X-Moderator-Key` con la chiave moderatore corretta (401 altrimenti).
 
 ## 6. Flusso di moderazione dei contributi
 
 1. Un utente propone una parola mancante o una correzione tramite l'interfaccia → salvata con stato `pending`.
-2. Un moderatore consulta `GET /api/contributions?status=pending` (o la tab **"In revisione"** nell'interfaccia) e chiama `POST /api/contributions/{id}/review` con `{"approve": true}` per accettarla.
-3. Se accettata ed è una nuova parola, viene aggiunta automaticamente al dizionario e il motore di traduzione aggiorna la sua cache in memoria, rendendola disponibile immediatamente nelle traduzioni successive.
+2. Un moderatore apre il pannello laterale (📖 Dizionario & contributi) → tab **"🛡️ Moderazione"**, inserisce la chiave moderatore (default `brescia-mod-2026`, vedi sezione 4.2) e vede l'elenco dei contributi in attesa.
+3. Con un click su **"✓ Approva"** o **"✕ Rifiuta"** il contributo viene revisionato. Se accettata ed è una nuova parola, viene aggiunta automaticamente al dizionario e il motore di traduzione aggiorna la sua cache in memoria, rendendola disponibile immediatamente nelle traduzioni successive — senza riavviare il server.
+4. La chiave inserita viene salvata nel browser (`localStorage`) per non doverla reinserire ad ogni visita; il pulsante "Esci" nella tab di moderazione la rimuove.
 
-> Nota: questo README non implementa un'interfaccia grafica di moderazione dedicata (solo l'endpoint API); può essere aggiunta come estensione futura (es. una vista admin protetta da autenticazione).
+Lo stesso flusso è disponibile anche via API pura (utile per script/automazioni), vedi tabella degli endpoint sopra.
 
 ## 7. Possibili estensioni future
 
